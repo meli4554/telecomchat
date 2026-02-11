@@ -1,0 +1,26 @@
+-- ============================================================
+-- TelecomChat - Major Brazilian Cities Reference
+-- ============================================================
+-- Cities are provided by users during registration and stored
+-- as a VARCHAR(100) on the users table. There is no separate
+-- cities table. The list below serves as a reference for the
+-- most common cities in Brazilian telecom operations.
+--
+-- Cidade               | Estado | UF
+-- ---------------------|--------|----
+-- Sao Paulo            | SP     | SP
+-- Rio de Janeiro       | RJ     | RJ
+-- Belo Horizonte       | MG     | MG
+-- Curitiba             | PR     | PR
+-- Porto Alegre         | RS     | RS
+-- Brasilia             | DF     | DF
+-- Salvador             | BA     | BA
+-- Fortaleza            | CE     | CE
+-- Recife               | PE     | PE
+-- Manaus               | AM     | AM
+--
+-- These cities represent the primary metropolitan areas where
+-- telecom professionals are concentrated. The chat feature
+-- groups users by their normalized city name so they can
+-- collaborate with nearby colleagues.
+-- ============================================================

@@ -1,0 +1,25 @@
+-- ============================================================
+-- TelecomChat - Specialties Reference
+-- ============================================================
+-- Specialties are hardcoded in the application layer and
+-- stored as a VARCHAR(100) on the users table. There is no
+-- separate specialties table; the app validates against this
+-- list at registration and profile-update time.
+--
+-- Current specialties:
+--   - Fibra Optica
+--   - Cabeamento Estruturado
+--   - GPON
+--   - RF (Radiofrequencia)
+--   - Wireless
+--   - CFTV
+--   - Telefonia
+--   - Data Center
+--   - Torres e Infraestrutura
+--   - Redes de Acesso
+--   - Projetos de Telecom
+--   - Manutencao Preventiva
+--   - Instalacao Residencial
+--   - Instalacao Corporativa
+--   - Outro
+-- ============================================================

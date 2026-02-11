@@ -1,0 +1,21 @@
+name = "telecomchat-api"
+main = "src/index.ts"
+compatibility_date = "2024-06-01"
+
+[vars]
+ENVIRONMENT = "development"
+
+# Hyperdrive binding for MySQL (Aiven)
+# [[hyperdrive]]
+# binding = "DB"
+# id = "<HYPERDRIVE_ID>"
+
+# R2 bucket for media uploads
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "telecomchat-media"
+
+# Secrets (set via wrangler secret put):
+# - JWT_SECRET
+# - ABLY_API_KEY
+# - DATABASE_URL (if not using Hyperdrive)

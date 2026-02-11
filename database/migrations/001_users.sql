@@ -1,0 +1,20 @@
+CREATE TABLE users (
+  id CHAR(36) PRIMARY KEY,
+  email VARCHAR(255) NOT NULL UNIQUE,
+  phone VARCHAR(20) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  name VARCHAR(100) NOT NULL,
+  avatar_key VARCHAR(255) DEFAULT NULL,
+  company VARCHAR(100) DEFAULT NULL,
+  city VARCHAR(100) NOT NULL,
+  state CHAR(2) NOT NULL,
+  specialty VARCHAR(100) NOT NULL,
+  bio TEXT DEFAULT NULL,
+  is_premium BOOLEAN DEFAULT FALSE,
+  total_points INT DEFAULT 0,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_users_city (city),
+  INDEX idx_users_state (state),
+  INDEX idx_users_total_points (total_points DESC)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -1,0 +1,44 @@
+# Flutter
+telecom_app/.dart_tool/
+telecom_app/.packages
+telecom_app/build/
+telecom_app/.flutter-plugins
+telecom_app/.flutter-plugins-dependencies
+telecom_app/android/.gradle/
+telecom_app/android/app/build/
+telecom_app/android/build/
+telecom_app/android/local.properties
+telecom_app/.idea/
+telecom_app/*.iml
+
+# API
+api/node_modules/
+api/dist/
+api/.dev.vars
+api/.wrangler/
+
+# Database
+database/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Windows device names
+nul
+
+# Misc
+*.log
